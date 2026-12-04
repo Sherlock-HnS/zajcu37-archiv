@@ -644,6 +644,7 @@ else
                 end
 
                 local cam = ent:GetAttachment(ent:LookupAttachment('camera'))
+                if not cam then return end
 
                 ply:AddFlags(FL_NOTARGET)
                 ply:Freeze(true)
